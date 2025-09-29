@@ -1,0 +1,19 @@
+.character-card__list {
+  margin: 5em 0;
+  width: 70%;
+  display: flex;
+}
+
+.character__data {
+  display: flex;
+  margin: 5em 0 15em 0;
+  justify-content: center;
+}
+
+@media (min-width: 1500px) {
+  .character-card__list {
+    margin: 5em 0;
+    width: 95%;
+    display: flex;
+  }
+}z

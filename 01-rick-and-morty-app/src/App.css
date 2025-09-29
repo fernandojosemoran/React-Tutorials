@@ -1,0 +1,13 @@
+.app-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 10em;
+  height: 100vh;
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
