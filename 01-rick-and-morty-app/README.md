@@ -39,3 +39,8 @@ En el desarrollo de esta aplicación se utilizan y explican a fondo los siguient
 * `useTransition` (Novedad)
 * `useNavigate` (de React Router)
 * **Hooks de terceros y Hooks Personalizados**
+
+
+## Obten el obsidean
+
+[descargar obsidean](https://drive.google.com/file/d/1axb3XYhHCrA-PO_xijBTxKW-XQL3kU0C/view?usp=sharing)
